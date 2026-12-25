@@ -38,8 +38,8 @@
   h2{font-size:31px;letter-spacing:-.3px;margin-bottom:12px}
   .sub{color:var(--muted);max-width:640px;margin-bottom:38px}
   .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:28px;transition:box-shadow .15s,transform .15s}
-  .card:hover{box-shadow:0 10px 28px rgba(28,36,48,.07);transform:translateY(-2px)}
+  .card{display:block;background:var(--card);cursor:pointer;border:1px solid var(--line);border-radius:14px;padding:28px;transition:box-shadow .15s,transform .15s}
+  .card:hover,.project:hover,.step:hover{box-shadow:0 10px 28px rgba(28,36,48,.07);transform:translateY(-2px)}
   .card .icon{width:44px;height:44px;border-radius:11px;background:var(--accent-soft);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
   .card h3{font-size:17px;margin-bottom:8px}
   .card p{font-size:15px;color:var(--muted);margin-bottom:14px}
@@ -54,12 +54,12 @@
   .stat b{display:block;font-size:29px;letter-spacing:-.5px}
   .stat span{font-size:14px;color:var(--muted)}
   .work{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-  .project{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:28px}
+  .project{display:block;background:var(--card);cursor:pointer;transition:box-shadow .15s,transform .15s}border:1px solid var(--line);border-radius:14px;padding:28px}
   .project .meta{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
   .project h3{font-size:18px;margin-bottom:8px}
   .project p{font-size:15px;color:var(--muted)}
   .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:step}
-  .step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:28px}
+  .step{display:block;background:var(--card);cursor:pointer;transition:box-shadow .15s,transform .15s}border:1px solid var(--line);border-radius:14px;padding:28px}
   .step::before{counter-increment:step;content:counter(step,decimal-leading-zero);display:block;font-weight:700;color:var(--accent);margin-bottom:12px;font-size:15px}
   .step h3{font-size:17px;margin-bottom:8px}
   .step p{font-size:15px;color:var(--muted)}
@@ -113,24 +113,24 @@
       <h2>What we do</h2>
       <p class="sub">Focused, unglamorous work that keeps operations running smoothly — built, maintained, and supported by the same people who wrote it.</p>
       <div class="grid">
-        <div class="card">
+        <a class="card" href="#contact">
           <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e86a2c" stroke-width="2"><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/><circle cx="12" cy="12" r="4"/></svg></div>
           <h3>Workflow automation</h3>
           <p>Scripts and services that connect the tools a team already uses — notifications, syncing, scheduled jobs, and the small glue in between.</p>
           <div class="tags"><span>Integrations</span><span>Scheduled jobs</span><span>Notifications</span></div>
         </div>
-        <div class="card">
+        <a class="card" href="#contact">
           <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e86a2c" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
           <h3>Internal dashboards</h3>
           <p>Lightweight web panels for monitoring, reporting, and day-to-day operations, designed to be opened every morning and understood at a glance.</p>
           <div class="tags"><span>Monitoring</span><span>Reporting</span><span>Admin panels</span></div>
         </div>
-        <div class="card">
+        <a class="card" href="#contact">
           <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e86a2c" stroke-width="2"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></div>
           <h3>Data pipelines</h3>
           <p>Collection, cleaning, and organization of operational data, with simple exports to the spreadsheets and systems people actually use.</p>
           <div class="tags"><span>Collection</span><span>Cleaning</span><span>Exports</span></div>
-        </div>
+        </a>
       </div>
     </div>
   </section>
@@ -141,26 +141,26 @@
       <h2>Things we have built</h2>
       <p class="sub">A few examples of the kind of internal tools we design, ship, and keep running.</p>
       <div class="work">
-        <div class="project">
+        <a class="project" href="#contact">
           <p class="meta">Internal tool · Operations</p>
           <h3>Operations dashboard</h3>
           <p>A single panel that pulls status from several services into one view, with alerts when something needs attention — replacing a morning routine of checking five different tabs.</p>
-        </div>
-        <div class="project">
+        </a>
+        <a class="project" href="#contact">
           <p class="meta">Automation · Email &amp; notifications</p>
           <h3>Mail routing helper</h3>
           <p>Automatic classification and forwarding of incoming mail for a distributed team, so the right person sees the right message without manual sorting.</p>
-        </div>
-        <div class="project">
+        </a>
+        <a class="project" href="#contact">
           <p class="meta">Data · Reporting</p>
           <h3>Weekly reporting pipeline</h3>
           <p>Scheduled collection and cleanup of operational numbers, delivered as a tidy spreadsheet and a short summary the team actually reads.</p>
-        </div>
-        <div class="project">
+        </a>
+        <a class="project" href="#contact">
           <p class="meta">Internal tool · Support</p>
           <h3>Shared inbox board</h3>
           <p>A lightweight board where teammates pick up incoming requests, see who is handling what, and avoid duplicated replies.</p>
-        </div>
+        </a>
       </div>
     </div>
   </section>
@@ -189,9 +189,9 @@
       <h2>How we work</h2>
       <p class="sub">No long sales process. A short conversation, a small first version, then steady iteration.</p>
       <div class="steps">
-        <div class="step"><h3>Understand the workflow</h3><p>We look at how the work actually happens today, where time is lost, and what “done” should look like.</p></div>
-        <div class="step"><h3>Build the smallest useful version</h3><p>A working tool in days, not a slide deck in months — then real feedback from the people using it.</p></div>
-        <div class="step"><h3>Maintain and improve</h3><p>Monitoring, fixes, and small upgrades over time, so the tool keeps earning its place.</p></div>
+        <a class="step" href="#contact"><h3>Understand the workflow</h3><p>We look at how the work actually happens today, where time is lost, and what “done” should look like.</p></a>
+        <a class="step" href="#contact"><h3>Build the smallest useful version</h3><p>A working tool in days, not a slide deck in months — then real feedback from the people using it.</p></a>
+        <a class="step" href="#contact"><h3>Maintain and improve</h3><p>Monitoring, fixes, and small upgrades over time, so the tool keeps earning its place.</p></a>
       </div>
       <p class="sub" style="margin:44px 0 16px">Tools we use every day</p>
       <div class="stack">
